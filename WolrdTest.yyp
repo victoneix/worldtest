@@ -35,7 +35,10 @@
   },
   "name":"WolrdTest",
   "resources":[
+    {"id":{"name":"obj_terrain","path":"objects/obj_terrain/obj_terrain.yy",},},
     {"id":{"name":"rm_world","path":"rooms/rm_world/rm_world.yy",},},
+    {"id":{"name":"spr_terrain","path":"sprites/spr_terrain/spr_terrain.yy",},},
+    {"id":{"name":"tls_terrain","path":"tilesets/tls_terrain/tls_terrain.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
